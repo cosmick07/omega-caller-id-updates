@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "0.2.11",
-    "file": "releases/0.2.11.bin",
-    "sha256": "96a25f7ab2aa6ab311242534433a812ecf613cd5a04515b19d1a0133ee8ef42f",
-    "size": 214187,
-    "published": "2026-11-07T02:08:23.681Z",
+    "version": "0.2.12",
+    "file": "releases/0.2.12.bin",
+    "sha256": "b1e003ab25edc2797a77ac1add248b87685f7cbd844e9b5fd9bbfa364f07b904",
+    "size": 219733,
+    "published": "2026-11-30T21:49:34.094Z",
     "urgent": true
   }
 }
